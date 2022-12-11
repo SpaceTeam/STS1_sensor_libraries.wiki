@@ -109,7 +109,7 @@ with SMBus(1) as bus:
 ```
 
 # Description of classes and their functions
-
+Before you scroll thru the eternity of function and class description, keep in mind that you can also look at the code of the library to better understand functions and classes.
 
 `twos_comp(val, bits)`
 
