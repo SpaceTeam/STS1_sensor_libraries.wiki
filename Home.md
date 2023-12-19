@@ -17,7 +17,7 @@ First of all the library itself ([STS1_Sensors.py](https://github.com/SpaceTeam/
 Moreover, two external libraries are mandatory. 
 **smbus2** is needed for the I2C communication with the sensors, and the **time** library is used for the BME688. As the **smbus2** library is usually not preinstalled, you have to do that. This can be easily done by entering the following command:
 
-`sudo pip3 install smbus2`
+`sudo apt install python3-smbus2`
 
 # Simple VS Advanced
 The first thing you need to do when using this library is to decide whether you would like to go the simple or the advanced more complex (and dangerous :) ) path. I would advise you to first go the simple path and then if you really want it, go the advanced path.
