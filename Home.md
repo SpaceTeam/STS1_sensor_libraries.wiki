@@ -12,7 +12,7 @@ This library is intended to be used with either the STS1 Raspi-Hat or the EDU mo
 # Dependencies
 In order for this library to function appropriately few things need to be considered.
 
-First of all the library itself ([STS1_Sensors.py](https://github.com/SpaceTeam/STS1_sensor_libraries/tree/master/library))needs to be downloaded and saved into the directory where you are writing your code.
+First of all the library itself ([STS1_Sensors.py](https://github.com/SpaceTeam/STS1_sensor_libraries/releases/tag/v0.1.0))needs to be downloaded and saved into the directory where you are writing your code.
 
 Moreover, two external libraries are mandatory. 
 **smbus2** is needed for the I2C communication with the sensors, and the **time** library is used for the BME688. As the **smbus2** library is usually not preinstalled, you have to do that. This can be easily done by entering the following command:
