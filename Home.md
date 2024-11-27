@@ -167,6 +167,7 @@ Fields
 The Sensors class is a wrapper for all individual sensor classes to make the use of them simpler.
 
 Functions
+
     * __init__(self, bus) initializes the class
     * disable_BME688(self) disables the BME688
     * disable_TMP112(self) disables the TMP112
